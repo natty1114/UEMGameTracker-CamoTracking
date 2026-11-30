@@ -813,6 +813,10 @@
       "3654882086": {
         "display": "Porter's Mark II Ray Gun",
         "name": "GUN RANGE"
+      },
+      "3848577583": {
+        "display": "Porter's Mark II Ray Gun",
+        "name": "RENOVATION"
       }
     },
     "t9_1911_up": {
@@ -903,6 +907,12 @@
       "2691637753": {
         "display": "Pellegrino Della Morte",
         "name": "CORRUPTION"
+      }
+    },
+    "t9_pi_marshal_rdw_up": {
+      "3848577583": {
+        "display": "Law and Order",
+        "name": "RENOVATION"
       }
     },
     "t9_pistol_burst_rdw_up": {
@@ -1064,6 +1074,12 @@
     "vf_coslo_up": {
       "3848577583": {
         "display": "Gilded Vengeance",
+        "name": "RENOVATION"
+      }
+    },
+    "vf_eft_m1911_up": {
+      "3848577583": {
+        "display": "Sally",
         "name": "RENOVATION"
       }
     },
