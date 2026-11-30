@@ -241,6 +241,12 @@
         "name": "GUN RANGE"
       }
     },
+    "fokkususp_up": {
+      "3654882086": {
+        "display": "Splinter",
+        "name": "GUN RANGE"
+      }
+    },
     "g362_up": {
       "3654882086": {
         "display": "GR3A7",
@@ -464,6 +470,12 @@
     "psg1_up": {
       "3654882086": {
         "display": "PZE9",
+        "name": "GUN RANGE"
+      }
+    },
+    "ragingbvll_up": {
+      "3654882086": {
+        "display": "Agonizing Bulldozer",
         "name": "GUN RANGE"
       }
     },
