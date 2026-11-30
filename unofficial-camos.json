@@ -1061,6 +1061,12 @@
         "name": "GUN RANGE"
       }
     },
+    "vf_coslo_up": {
+      "3848577583": {
+        "display": "Gilded Vengeance",
+        "name": "RENOVATION"
+      }
+    },
     "winchester1887_up": {
       "3654882086": {
         "display": "Terminator",
