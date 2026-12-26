@@ -461,6 +461,12 @@
         "name": "GUN RANGE"
       }
     },
+    "p90smg_up": {
+      "3654882086": {
+        "display": "Lightweight Slayer",
+        "name": "GUN RANGE"
+      }
+    },
     "pdrsmg_up": {
       "3654882086": {
         "display": "Havoc",
